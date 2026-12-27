@@ -1,0 +1,202 @@
+[
+ {
+  "name": "Future value of savings",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Saved now (\u20ac)",
+    "default": 25000.0
+   },
+   {
+    "label": "Annual return (%)",
+    "default": 5.0
+   },
+   {
+    "label": "Years",
+    "default": 25.0
+   }
+  ],
+  "expr": "a*(1+b/100)**c"
+ },
+ {
+  "name": "Monthly saving to goal",
+  "unit": "\u20ac/month",
+  "fields": [
+   {
+    "label": "Goal (\u20ac)",
+    "default": 300000.0
+   },
+   {
+    "label": "Annual return (%)",
+    "default": 5.0
+   },
+   {
+    "label": "Years",
+    "default": 25.0
+   }
+  ],
+  "expr": "a*(b/100/12)/((1+b/100/12)**(c*12)-1)"
+ },
+ {
+  "name": "Pension income gap",
+  "unit": "\u20ac/month",
+  "fields": [
+   {
+    "label": "Target income (\u20ac/month)",
+    "default": 2400.0
+   },
+   {
+    "label": "Expected pension (\u20ac/month)",
+    "default": 1650.0
+   }
+  ],
+  "expr": "a-b"
+ },
+ {
+  "name": "Years to reach goal",
+  "unit": "years",
+  "fields": [
+   {
+    "label": "Goal (\u20ac)",
+    "default": 300000.0
+   },
+   {
+    "label": "Saved now (\u20ac)",
+    "default": 25000.0
+   },
+   {
+    "label": "Annual return (%)",
+    "default": 5.0
+   }
+  ],
+  "expr": "log(a/b)/log(1+c/100)"
+ },
+ {
+  "name": "Withdrawal guide (4%)",
+  "unit": "\u20ac/year",
+  "fields": [
+   {
+    "label": "Pot (\u20ac)",
+    "default": 300000.0
+   },
+   {
+    "label": "Withdrawal rate (%)",
+    "default": 4.0
+   }
+  ],
+  "expr": "a*b/100"
+ },
+ {
+  "name": "Pot needed for income",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Wanted income (\u20ac/year)",
+    "default": 12000.0
+   },
+   {
+    "label": "Withdrawal rate (%)",
+    "default": 4.0
+   }
+  ],
+  "expr": "a/(b/100)"
+ },
+ {
+  "name": "Inflation-adjusted value",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Future amount (\u20ac)",
+    "default": 300000.0
+   },
+   {
+    "label": "Inflation (%)",
+    "default": 2.0
+   },
+   {
+    "label": "Years",
+    "default": 25.0
+   }
+  ],
+  "expr": "a/(1+b/100)**c"
+ },
+ {
+  "name": "Replacement rate",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Retirement income (\u20ac/month)",
+    "default": 2100.0
+   },
+   {
+    "label": "Working income (\u20ac/month)",
+    "default": 3200.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Employer match value",
+  "unit": "\u20ac/year",
+  "fields": [
+   {
+    "label": "Salary (\u20ac/year)",
+    "default": 42000.0
+   },
+   {
+    "label": "Match (%)",
+    "default": 4.0
+   }
+  ],
+  "expr": "a*b/100"
+ },
+ {
+  "name": "Years pot can fund",
+  "unit": "years",
+  "fields": [
+   {
+    "label": "Pot (\u20ac)",
+    "default": 300000.0
+   },
+   {
+    "label": "Annual withdrawal (\u20ac)",
+    "default": 14400.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Savings rate",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Monthly saving (\u20ac)",
+    "default": 450.0
+   },
+   {
+    "label": "Monthly income (\u20ac)",
+    "default": 3200.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Compound growth added",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Saved now (\u20ac)",
+    "default": 25000.0
+   },
+   {
+    "label": "Annual return (%)",
+    "default": 5.0
+   },
+   {
+    "label": "Years",
+    "default": 25.0
+   }
+  ],
+  "expr": "a*((1+b/100)**c-1)"
+ }
+]
